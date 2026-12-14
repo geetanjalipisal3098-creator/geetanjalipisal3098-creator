@@ -3,7 +3,7 @@
 Commercial Finance & FP&A Analyst based in London, United Kingdom.
 
 [![GitHub](https://img.shields.io/badge/GitHub-geetanjalipisal3098--creator-181717?style=flat&logo=github)](https://github.com/geetanjalipisal3098-creator)
-[![Web Portfolio](https://img.shields.io/badge/Web_Portfolio-geetanjalipisal3098--creator.github.io-0F3D3E?style=flat&logo=googlechrome&logoColor=white)](https://geetanjalipisal3098-creator.github.io)
+[![Web Portfolio](https://img.shields.io/badge/Web_Portfolio-geetanjalipisal3098--creator.github.io-1B2A4A?style=flat&logo=googlechrome&logoColor=white)](https://geetanjalipisal3098-creator.github.io)
 [![Location](https://img.shields.io/badge/Location-London%2C_UK-00247D.svg)](https://en.wikipedia.org/wiki/London)
 [![Email](https://img.shields.io/badge/Email-geetapisal2598%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:geetapisal2598@gmail.com)
 
